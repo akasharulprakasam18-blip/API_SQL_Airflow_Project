@@ -1,0 +1,11 @@
+api_env/
+api_sql_airflow_env/
+**/api_sql_airflow_env/
+**/__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+airflow.db
+logs/
+data/raw/

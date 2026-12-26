@@ -1,0 +1,7 @@
+pandas
+requests
+SQLAlchemy
+PyMySQL
+apache-airflow
+apache-airflow-providers-databricks
+databricks-sdk
